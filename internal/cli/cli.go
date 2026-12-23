@@ -76,7 +76,7 @@ func Run(args []string, stdout, stderr io.Writer) int {
 	format := fl.String("format", "text", "output format: text, json or sarif")
 	asJSON := fl.Bool("json", false, "shorthand for --format json")
 	strict := fl.Bool("strict", false, "treat warnings as failures")
-	disable := fl.String("disable", "", "comma separated rule ids to skip, for example SF003,SF006")
+	disable := fl.String("disable", "", "comma separated rule ids to skip, for example SF003,SF004")
 	list := fl.Bool("list-rules", false, "print the rules and exit")
 	showVersion := fl.Bool("version", false, "print the version and exit")
 
